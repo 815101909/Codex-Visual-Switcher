@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak-*
+.codex-visual-switcher.json
+.tmp-test/
+profiles/
+_profile_test/
+_perf_test/
+_perf_test_noop/
